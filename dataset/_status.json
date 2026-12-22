@@ -1,0 +1,22 @@
+{
+  "uptime": "4h 20m 1s",
+  "updatedAt": "2026-12-22T12:45:21.330Z",
+  "lumina": {
+    "state": "done",
+    "page": 2498,
+    "totalPages": 2498,
+    "ok": 21318,
+    "skipped": 16,
+    "fail": 17,
+    "failed": 17
+  },
+  "rimichan": {
+    "state": "done",
+    "page": 0,
+    "totalPages": 154,
+    "ok": 0,
+    "skipped": 0,
+    "fail": 0,
+    "failed": 0
+  }
+}
